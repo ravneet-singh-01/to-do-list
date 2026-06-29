@@ -1,0 +1,38 @@
+.title{
+        font-size: 35px;
+        color: rgb(67, 72, 77);
+    }
+    div{
+        padding-top: 10px;
+    }
+    input{
+        height: 40px;
+        font-size: 18px;
+        padding-left: 10px;;
+    }
+    body{
+        font-family: Arial, Helvetica, sans-serif;
+    }
+    .todo-grid{
+        display: grid;
+        grid-template-columns: 200px 180px 100px;
+        grid-auto-rows: 40px;
+        column-gap: 10px;
+        row-gap: 10px;
+        margin-top:10px;
+        padding-left: 5px;
+    }
+    .button-green{
+        background-color: green;
+        border:none;
+        color: white;
+        font-size: 15px;
+        border-radius: 8px;
+    }
+    .button-red{
+        background-color: rgb(183, 49, 49);
+        border:none;
+        color: white;
+        font-size: 15px;
+        border-radius: 8px;
+    }
